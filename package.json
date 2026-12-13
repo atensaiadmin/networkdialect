@@ -1,7 +1,7 @@
 {
   "name": "network-dialect",
   "version": "0.1.0",
-  "description": "A deterministic OVS and FRR command interface that runs in a process \u2014 no container, no root, no kernel.",
+  "description": "A deterministic OVS and FRR command interface that runs in a process — no container, no root, no kernel.",
   "license": "MIT",
   "type": "module",
   "main": "./src/index.js",
@@ -11,7 +11,7 @@
     "./frr": "./src/frr.js"
   },
   "bin": {
-    "dial": "./bin/dial.js"
+    "dial": "bin/dial.js"
   },
   "files": [
     "src",
