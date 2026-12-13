@@ -1,0 +1,40 @@
+{
+  "name": "network-dialect",
+  "version": "0.1.0",
+  "description": "A deterministic OVS and FRR command interface that runs in a process \u2014 no container, no root, no kernel.",
+  "license": "MIT",
+  "type": "module",
+  "main": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js",
+    "./ovs": "./src/ovs.js",
+    "./frr": "./src/frr.js"
+  },
+  "bin": {
+    "dial": "./bin/dial.js"
+  },
+  "files": [
+    "src",
+    "bin",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "repl": "node bin/dial.js"
+  },
+  "keywords": [
+    "network",
+    "testing",
+    "test-double",
+    "ovs",
+    "openvswitch",
+    "frr",
+    "cli",
+    "automation",
+    "deterministic"
+  ]
+}
