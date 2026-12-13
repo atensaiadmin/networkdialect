@@ -24,6 +24,7 @@
   },
   "scripts": {
     "test": "node --test test/*.test.js",
+    "prepublishOnly": "npm test",
     "repl": "node bin/dial.js"
   },
   "keywords": [
