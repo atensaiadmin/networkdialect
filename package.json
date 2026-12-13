@@ -1,6 +1,6 @@
 {
   "name": "network-dialect",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "A deterministic OVS and FRR command interface that runs in a process — no container, no root, no kernel.",
   "license": "MIT",
   "type": "module",
