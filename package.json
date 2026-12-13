@@ -27,6 +27,14 @@
     "prepublishOnly": "npm test",
     "repl": "node bin/dial.js"
   },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/atensaiadmin/networkdialect.git"
+  },
+  "homepage": "https://github.com/atensaiadmin/networkdialect#readme",
+  "bugs": {
+    "url": "https://github.com/atensaiadmin/networkdialect/issues"
+  },
   "keywords": [
     "network",
     "testing",

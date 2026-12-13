@@ -1,5 +1,10 @@
 # network-dialect
 
+[![npm version](https://img.shields.io/npm/v/network-dialect)](https://www.npmjs.com/package/network-dialect)
+[![ci](https://github.com/atensaiadmin/networkdialect/actions/workflows/ci.yml/badge.svg)](https://github.com/atensaiadmin/networkdialect/actions/workflows/ci.yml)
+[![license](https://img.shields.io/npm/l/network-dialect)](./LICENSE)
+[![node](https://img.shields.io/node/v/network-dialect)](./package.json)
+
 A deterministic OVS and FRR command interface that runs inside a process — no
 container, no root, no kernel, no dependencies.
 
