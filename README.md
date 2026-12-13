@@ -23,6 +23,11 @@ console.log(r1.exec("show ip route").output);
 
 Same module in Node and in the browser: plain ESM, no build step.
 
+**See it working first:** [packetcruise.com](https://packetcruise.com) is a
+browser bench built on the same ideas — place the devices, send a ping, and read
+the decisions each one made. The console there speaks this module's OVS and FRR
+vocabulary, so you can try a command before you write it into a test.
+
 ## Why this exists
 
 People who write network automation have no real device in CI.
